@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 官网 / Website
+    url: https://senselab.peaiot.com/
+    about: 项目介绍、能力说明与文档入口
+  - name: 客户端与文档 / Client & docs
+    url: https://github.com/peaiot/SenseLab
+    about: SenseLab 客户端源码与使用文档
+  - name: 安全问题 / Security
+    url: https://github.com/orgs/peaiot/people
+    about: 请勿使用公开 Issue 报告安全漏洞，先联系维护者获取私密渠道
